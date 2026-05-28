@@ -1,0 +1,14 @@
+{
+  "name": "smart-trip-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React Native frontend for Smart Trip Management App",
+  "main": "App.js",
+  "scripts": {
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.74.1"
+  }
+}

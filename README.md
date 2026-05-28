@@ -45,3 +45,49 @@ If the exercise isn't ready in 20 seconds, please check the [Actions](../../acti
 ---
 
 &copy; 2026 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+
+---
+
+## Smart Trip Management App (New)
+
+This repository now includes a beginner-friendly full-stack starter for a **Smart Trip Management App**:
+
+- `frontend/` → React Native mobile UI
+- `backend/` → Node.js + Express APIs (MongoDB-ready, demo-data fallback)
+
+### Core features included
+
+1. **AI Smart Checklist Generator**
+   - Input: trip type, destination, duration
+   - Output: auto-generated checklist (Passport, Charger, Medicines, Cash, Clothes, Visa, Travel tickets + smart extras)
+2. **Reminder & Notification System**
+   - Reminder APIs and default “before leaving home” reminder list:
+   - Turn off gas, switch off geyser/lights, lock doors, water plants
+   - Firebase integration point is exposed via reminder API responses (`provider: firebase-ready`)
+3. **Task Management Dashboard**
+   - Add, edit, delete, and complete tasks
+   - Task categories: Documents, Electronics, Home Safety, Shopping
+   - Mobile-first screen and dark/light mode support using system theme
+
+### Run backend
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+### Test backend
+
+```bash
+cd backend
+npm test
+```
+
+### Run frontend
+
+```bash
+cd frontend
+npm install
+npm start
+```
